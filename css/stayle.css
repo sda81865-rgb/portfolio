@@ -1,0 +1,100 @@
+
+body{
+      margin:0;
+      padding-bottom:72px; 
+      background-color: rgb(232, 232, 232);
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+h4{
+    position: relative;
+    font-size: 30px;
+    top: 195px;
+    left: 550px;
+}
+#pll{
+    font-family: Algerian;
+    color: rgb(14, 14, 14);
+}
+#plop{
+    font-family: Simple Indust Shaded;
+}
+h5{
+    position: relative;
+    font-size: 20px;
+    top: 259px;
+    left:59px;
+}
+
+img{
+    width: 320px;
+    position: absolute;
+    margin-bottom: 30%;
+}
+.nav{
+      position:relative;
+      margin-top: 350px;
+      left:0; right:0;
+      bottom:0;
+      background: var(--bg);
+      border-top: 1px solid #000000;
+      display:flex;
+      justify-content: space-around;
+      padding: 6px;
+      z-index: 100;
+      flex-wrap: wrap;
+}
+:root{
+      --bg: rgb(232, 232, 232);   
+      --item: rgb(255, 253, 251);     
+      --text: #0c0c0c;    
+      --active: #615995;   
+      --hover: rgb(232, 232, 232);   
+}
+.nav a{
+      flex:1;
+      text-decoration:none;
+      color: var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 10px;
+      background: var(--item);
+      border-radius: 12px;
+      margin: 2px;
+      transition: transform .15s ease, background .2s ease;
+      font-weight:600;
+      border: 2px solid #5f5675;
+      font-size:14px;
+    }
+
+.nav a:hover{ 
+    background: var(--hover);
+     transform: translateY(-2px); 
+     color: rgb(33, 40, 167);
+}
+.nav a.active{ 
+    color: #ffffff; 
+     background: linear-gradient(to left, #3f2492, #e3e7ee); 
+    border-color: #502b8b; 
+}
+ @media (min-width: 840px){
+      body{ padding-bottom:0; }
+      .nav{
+        top:0; bottom:auto;
+        border-top:none;
+        border-bottom:1px solid #939599;
+        justify-content:center;
+        gap:8px;
+        padding: 10px;
+      }
+      .container{ padding-top:96px; }
+      .nav a{ font-size:16px; }
+}
+.ppo{
+    display: flex;
+    flex-wrap: wrap;
+    right: 20px;
+}
